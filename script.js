@@ -116,6 +116,17 @@ const mindScopeProjectImages = [
 
 ];
 
+const financeProjectImages = [
+  { src: 'images/dashboard.png', caption: 'Personal Finance Tracker — Dashboard' },
+  { src: 'images/transaction.png', caption: 'Personal Finance Tracker — Transactions' },
+  { src: 'images/categories.png', caption: 'Personal Finance Tracker — Categories' },
+  { src: 'images/budget.png', caption: 'Personal Finance Tracker — Budget' },
+  { src: 'images/calendar.png', caption: 'Personal Finance Tracker — Calendar' },
+  { src: 'images/monthly summary.png', caption: 'Personal Finance Tracker — Monthly Summary' },
+  { src: 'images/smart insights.png', caption: 'Personal Finance Tracker — Smart Insights' },
+  { src: 'images/settings & backup.png', caption: 'Personal Finance Tracker — Settings & Backup' }
+];
+
 let projectImages = hardwareProjectImages;
 
 let currentImage = 0;
@@ -150,6 +161,11 @@ document.getElementById('openMindScopeGallery')?.addEventListener('click', () =>
   projectImages = mindScopeProjectImages;
   openGallery();
 
+});
+
+document.getElementById('openFinanceGallery')?.addEventListener('click', () => {
+  projectImages = financeProjectImages;
+  openGallery();
 });document.getElementById('lightboxClose')?.addEventListener('click', closeGallery);
 document.getElementById('lightboxPrev')?.addEventListener('click', () => changeImage(-1));
 document.getElementById('lightboxNext')?.addEventListener('click', () => changeImage(1));
